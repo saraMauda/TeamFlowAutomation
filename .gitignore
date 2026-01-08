@@ -1,0 +1,11 @@
+bin/
+obj/
+packages/
+.vs/
+*.user
+*.suo
+*.log
+chromedriver*
+*.exe
+Thumbs.db
+.DS_Store
